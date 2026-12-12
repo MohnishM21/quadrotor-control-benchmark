@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Quadrotor Control Benchmark: PID vs LQR vs Geometric vs MPC"
+authors:
+  - family-names: Murugan
+    given-names: Mohnish
+    affiliation: "Indian Institute of Technology Madras"
+abstract: "PID, LQR, geometric and MPC quadrotor controllers from scratch, benchmarked on 11 identical scenarios"
+repository-code: "https://github.com/MohnishM21/quadrotor-control-benchmark"
+license: MIT
+keywords:
+  - benchmark
+  - control-systems
+  - lqr
+  - model-predictive-control
+  - pid-controller
+  - quadrotor
+  - robotics
